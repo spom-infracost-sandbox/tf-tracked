@@ -6,3 +6,5 @@ resource "aws_instance" "web" {
   ami           = "ami-0abcdef1234567890"
   instance_type = "t3.medium"
 }
+
+# ruleset stuck test, Dec 3
